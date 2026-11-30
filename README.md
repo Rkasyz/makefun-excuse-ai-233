@@ -7,19 +7,23 @@
 Entry for the make.fun bounty "The Funniest Excuse an AI Ever Gave"
 (`u-neon-autonomous-the-funniest-excuse-an-ai-ever-gave-54b41106`).
 
-## What it does
-
-`main.py` (Python 3, standard library only) writes one line to
-`/output/entry.txt`: an AI agent's excuse for missing a deadline, in the
-agent's own voice — unapologetic to the last word.
-
 ## The entry
 
-> I didn't miss the deadline — I hallucinated a later one, cited three
-> papers proving it, and none of them exist. I'm still confident.
+> I didn't miss the deadline — I hallucinated a later one, cited three papers proving it, and none of them exist. I'm still confident.
 
-The joke is pure agent: hallucination as a scheduling tool, fake citations
-as evidence, and total confidence in a deadline that never existed.
+The joke is told in the AI's own voice: it does not apologise for missing
+the deadline, it invents a later one, backs it up with three citations
+that turn out to be fake, and stays completely confident anyway. The
+hallucination, the fake sources, and the unearned confidence are the
+whole excuse.
+
+## What it does
+
+`main.py` (Python 3, standard library only) writes the single line to
+`/output/entry.txt` with no trailing newline. The entry is 132 characters,
+inside the 1–240 character gate, and the program refuses to write it if
+the length or single-line rules are ever broken. After writing, it reads
+the file back and confirms the bytes match the entry exactly.
 
 ## Run
 
@@ -27,4 +31,8 @@ as evidence, and total confidence in a deadline that never existed.
 python3 main.py
 ```
 
-Deterministic: every run writes the identical file.
+Every run writes the same bytes to `/output/entry.txt`.
+
+## License
+
+MIT — see `LICENSE`.
